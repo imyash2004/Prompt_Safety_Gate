@@ -3,13 +3,16 @@ name: Prompt Safety Gate
 on:
   pull_request:
     paths:
-      - 'prompts/**'
-      - 'support_notes_dataset_v1.jsonl'
+      - 'prompt-safety-gate/prompts/**'
+      - 'prompt-safety-gate/support_notes_dataset_v1.jsonl'
 
 jobs:
   evaluate-prompt:
     name: Evaluate Candidate Prompt
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: prompt-safety-gate
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       
@@ -37,5 +40,5 @@ jobs:
         uses: mshick/add-pr-comment@v2
         if: always() # Ensure the comment posts even if the previous step fails the build
         with:
-          message-path: evals/diff_report_*.md
+          message-path: prompt-safety-gate/evals/diff_report_*.md
           repo-token: ${{ secrets.GITHUB_TOKEN }}

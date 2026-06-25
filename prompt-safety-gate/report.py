@@ -52,10 +52,10 @@ def generate_markdown_report_with_llm(baseline: Dict[str, Any], candidate: Dict[
 
 def run_auto_report(candidate_path: str):
     """Automatically finds the latest v1.0 baseline and compares the given candidate against it."""
-    evals_dir = Path("evals")
-    v1_runs = list(evals_dir.glob("run_v1.0_*.json"))
+    baselines_dir = Path("baselines")
+    v1_runs = list(baselines_dir.glob("run_v1.0_*.json"))
     if not v1_runs:
-        print("No baseline v1.0 runs found in evals/ to compare against. Skipping report generation.")
+        print("No baseline v1.0 runs found in baselines/ to compare against. Skipping report generation.")
         return
         
     # Sort by modification time (latest first)

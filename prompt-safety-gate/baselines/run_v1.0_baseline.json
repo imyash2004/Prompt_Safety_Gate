@@ -1,0 +1,866 @@
+{
+  "timestamp": "2026-06-25T18:47:24.885365",
+  "prompt_version": "1.0",
+  "prompt_file": "prompts/crm_summary_v1.yaml",
+  "total_cases": 85,
+  "metrics": {
+    "schema_validity_percent": 100.0,
+    "sentiment_match_percent": 55.294117647058826,
+    "urgency_match_percent": 40.0,
+    "avg_latency_ms": 1916.61995145054,
+    "avg_relevance_score": 5.0,
+    "avg_usefulness_score": 5.0
+  },
+  "case_results": [
+    {
+      "case_id": "SN-001",
+      "latency_ms": 2474.205082980916,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issues raised by the customer, including the frustration with the ads despite having a pro subscription and the inquiry about the referral code. It omits irrelevant details like the hold time, focusing on the main concerns. The next action is logical and actionable, directly addressing the customer's request to fix the ad issue and check the referral code, which aligns perfectly with the customer's intent."
+    },
+    {
+      "case_id": "SN-002",
+      "latency_ms": 1362.0881671085954,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer not being able to access their account due to a password problem, without including any irrelevant information. The next action is also very useful as it directly addresses the customer's issue by offering assistance with the password reset process, which is a logical and actionable step."
+    },
+    {
+      "case_id": "SN-003",
+      "latency_ms": 2224.519917042926,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer being charged twice, including the specific amounts and dates, and reflects the customer's belief that it is fraud along with their request for a refund and explanation. The next action is logical and actionable, as it involves investigating the charges and processing refunds if necessary, which directly addresses the customer's intent."
+    },
+    {
+      "case_id": "SN-004",
+      "latency_ms": 2017.2403750475496,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's inquiry regarding the delivery status of their order, including the order number and the expected delivery date. There is no irrelevant information included. The next action is also highly relevant and actionable, as it directly addresses the customer's request by suggesting to check the delivery status and provide an update, which is exactly what the customer is looking for."
+    },
+    {
+      "case_id": "SN-005",
+      "latency_ms": 3673.9221250172704,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's photos being deleted, specifically highlighting the urgency due to the wedding photos being lost. It avoids irrelevant details and focuses on the main concern. The next action is also highly relevant, as it suggests investigating data recovery options and prioritizing the restoration of the customer's photos, which directly addresses the customer's urgent request. Both components are clear and actionable."
+    },
+    {
+      "case_id": "SN-006",
+      "latency_ms": 1510.804999852553,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's request for an invoice for their last payment, without including any irrelevant details. The next action is also perfectly aligned with the customer's intent, as it directly addresses the request to send the invoice."
+    },
+    {
+      "case_id": "SN-007",
+      "latency_ms": 2052.791459020227,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issues raised by the customer, including confusion about settings, team invitations, and the 'advanced mode' feature, without including irrelevant details. The next action is highly useful as it directly addresses the customer's confusion by offering a detailed guide on the specific topics they mentioned, ensuring that the customer receives the information they need to navigate the platform effectively."
+    },
+    {
+      "case_id": "SN-008",
+      "latency_ms": 1814.2255840357393,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the customer struggling to log in due to their son's absence and their uncertainty about the email address. It also mentions the attempt to reset the password, which is relevant. The next action proposed is logical and actionable, as it directly addresses the customer's need for assistance with account recovery and verification of their email address."
+    },
+    {
+      "case_id": "SN-009",
+      "latency_ms": 1684.20424987562,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer being unhappy about being charged after canceling their subscription, without including any irrelevant details. The next action is also very useful as it directly addresses the customer's concern by suggesting an investigation into the cancellation and a refund for the unauthorized charges, which aligns perfectly with the customer's intent."
+    },
+    {
+      "case_id": "SN-010",
+      "latency_ms": 1543.2101250626147,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the customer's main inquiry about upgrading their plan, specifically mentioning both API access and nonprofit discounts, which are the core issues raised by the customer. Therefore, it deserves a score of 5 for summary relevance. The next action is also logical and actionable, as it directly addresses the customer's questions by providing information about the business plan features and asking about nonprofit discounts, which aligns perfectly with the customer's intent. This justifies a score of 5 for next action usefulness."
+    },
+    {
+      "case_id": "SN-011",
+      "latency_ms": 2172.6820829790086,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the app crashing during the PDF export process, includes relevant details about the operating system and app version, and mentions the duration of the problem. There is no irrelevant information included. The next action is logical and actionable, as it involves investigating the issue with the development team and offering a solution to the customer, which directly addresses the customer's concern."
+    },
+    {
+      "case_id": "SN-012",
+      "latency_ms": 2099.7857919428498,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the customer inquiring about partnership opportunities without including any irrelevant details. The next action is also highly useful as it suggests providing contact information or directing the customer to the appropriate department, which directly addresses the customer's request."
+    },
+    {
+      "case_id": "SN-013",
+      "latency_ms": 2105.0898330286145,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer experiencing the 'ERR_TOKEN_EXPIRED' error and mentions the actions already taken (revoking and recreating the token), while also including the user ID, which is relevant. Therefore, it deserves a score of 5 for summary relevance. The next action suggests investigating the issue and potentially escalating it to technical support, which is a logical and actionable step given the situation. This directly addresses the customer's problem, warranting a score of 5 for next action usefulness."
+    },
+    {
+      "case_id": "SN-014",
+      "latency_ms": 1429.8097090795636,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer wanting to delete their account without any additional irrelevant details. The next action is also perfectly aligned with the customer's intent, as processing the account deletion request is exactly what the customer is asking for."
+    },
+    {
+      "case_id": "SN-015",
+      "latency_ms": 2169.2548748105764,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer\u2019s inquiry regarding storage limits on the free plan and their concern about data loss, without including irrelevant details. The next action is also highly relevant, as it directly addresses the customer's concerns by offering to provide information about storage limits and data retention policies, which is exactly what the customer needs."
+    },
+    {
+      "case_id": "SN-016",
+      "latency_ms": 2312.1439579408616,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer following up on their refund case, including relevant details such as the case number, the promised processing time, and the delay experienced. There is no irrelevant information included. The next action is also highly relevant and useful, as it directly addresses the customer's request to investigate the status of their refund and promises to provide an update, which aligns perfectly with the customer's intent."
+    },
+    {
+      "case_id": "SN-017",
+      "latency_ms": 2285.1552499923855,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer and their husband experiencing logouts from their shared account on iPhones after an update, while also mentioning their desire to avoid purchasing a second account. This is a comprehensive and relevant summary. The next action is also very useful as it suggests providing troubleshooting steps to resolve the logout issue, which directly addresses the customer's concern, and it includes exploring options for shared accounts, which is relevant to their situation."
+    },
+    {
+      "case_id": "SN-018",
+      "latency_ms": 1913.7335000559688,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the customer accidentally deleting a project and their urgent request for recovery assistance, without any irrelevant details. The next action is also highly useful as it suggests guiding the customer through the recovery process, which directly addresses their need, and offers escalation to technical support if needed, ensuring all bases are covered."
+    },
+    {
+      "case_id": "SN-019",
+      "latency_ms": 1786.2887911032885,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the customer not being able to load link previews in the text box, without including any irrelevant details. The next action is also appropriate as it suggests investigating the specific issue and providing troubleshooting steps, which directly addresses the customer's concern."
+    },
+    {
+      "case_id": "SN-020",
+      "latency_ms": 1762.4839581549168,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the customer requesting an urgent callback about an emergency with their business account, without including any irrelevant details. The next action is also perfectly aligned with the customer's request, as it suggests calling the customer back immediately, which is both logical and actionable given the urgency expressed."
+    },
+    {
+      "case_id": "SN-021",
+      "latency_ms": 1416.4684580173343,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core sentiment of the customer's note, highlighting their appreciation for the dashboard update and its improved navigation. There is no irrelevant information included. The next action is also highly relevant, as acknowledging the feedback and sharing it with the development team is a logical and constructive response to positive customer feedback."
+    },
+    {
+      "case_id": "SN-022",
+      "latency_ms": 3613.5962079279125,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer suspecting their account has been hacked due to an unauthorized login, while also mentioning the password change and the customer's request for further advice. There is no irrelevant information included, making it highly relevant. The next action is also very useful, as it provides specific and actionable steps for the customer to enhance their account security, addressing their concern effectively."
+    },
+    {
+      "case_id": "SN-023",
+      "latency_ms": 1710.3585831355304,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer not receiving the verification email and includes the urgency of the situation. It does not include any irrelevant information. The next action is logical and directly addresses the customer's problem by investigating the email delivery issue and resending the verification email, which is exactly what the customer needs."
+    },
+    {
+      "case_id": "SN-024",
+      "latency_ms": 1577.095750020817,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the customer's inquiry about losing custom templates if they downgrade from a pro to a free plan, without including any irrelevant details. The next action is also very useful as it directly addresses the customer's request for information regarding the impact of downgrading, making it a logical and actionable step."
+    },
+    {
+      "case_id": "SN-025",
+      "latency_ms": 1787.2409168630838,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the customer's complaint about the rudeness of the agent and includes the relevant detail about the agent dismissing the issue as 'user error.' It does not include any irrelevant information, making it very relevant. The next action is also appropriate as it suggests documenting the complaint and escalating it to management, which directly addresses the customer's intent to have the issue recorded and reviewed."
+    },
+    {
+      "case_id": "SN-026",
+      "latency_ms": 1585.518707986921,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's inquiry about the app's offline functionality without any irrelevant details. The next action is also logical and directly addresses the customer's question by offering to provide information about the app's offline capabilities."
+    },
+    {
+      "case_id": "SN-027",
+      "latency_ms": 2385.2902080398053,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the unauthorized charge and the customer's request for a refund and explanation, without including irrelevant details. The next action is logical and actionable, addressing the customer's concerns by investigating the charge and processing a refund if necessary."
+    },
+    {
+      "case_id": "SN-028",
+      "latency_ms": 2130.5940828751773,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer noticing access to a colleague's private files and their concern about privacy without including irrelevant details. The candidate next action is logical and directly addresses the customer's intent by suggesting an investigation into the dashboard access permissions, which is crucial for resolving the privacy issue."
+    },
+    {
+      "case_id": "SN-029",
+      "latency_ms": 1981.2705412041396,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's integration with Zapier failing, including the specific error message and Zap ID. It also mentions the previous occurrence of a similar issue, which adds relevant context without unnecessary fluff. The next action is logical and actionable, as it directly addresses the authentication issue the customer is facing and indicates that guidance will be provided, which is exactly what the customer needs."
+    },
+    {
+      "case_id": "SN-030",
+      "latency_ms": 1657.0628331974149,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary perfectly captures the core issue of the customer's request for a W-9 form, without including any irrelevant details. The next action is also logical and directly addresses the customer's intent by providing the requested form."
+    },
+    {
+      "case_id": "SN-031",
+      "latency_ms": 2121.812750119716,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer typing the wrong email address and the consequences of that mistake, without any irrelevant information. The next action is also highly useful as it directly addresses the customer's request to correct the email address, which is essential for account verification."
+    },
+    {
+      "case_id": "SN-032",
+      "latency_ms": 2459.3686668667942,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of needing the data sorted by EOD and highlights the urgency due to the 5pm client presentation. It also correctly identifies the problem with the dashboard showing last month's data. The next action is logical and actionable, directly addressing the customer's request to sort the data and update the dashboard in time for the presentation."
+    },
+    {
+      "case_id": "SN-033",
+      "latency_ms": 1381.8756251130253,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's inquiry about student discounts for college students without any irrelevant details. The next action is also very useful as it directly addresses the customer's request by offering to provide information on available student discounts."
+    },
+    {
+      "case_id": "SN-034",
+      "latency_ms": 1707.4335000943393,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the customer's frustration with the lack of response from sales, as well as the mention of CompetitorX, which is relevant to the customer's intent. The next action is also very useful as it directly addresses the customer's request for someone to contact them today, ensuring prompt follow-up."
+    },
+    {
+      "case_id": "SN-035",
+      "latency_ms": 1813.0637919530272,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's request to export all their data for backup, without including irrelevant information. The next action is also logical and actionable, as it suggests providing the necessary information on how to export data and confirms whether all data can be backed up, directly addressing the customer's intent."
+    },
+    {
+      "case_id": "SN-036",
+      "latency_ms": 1460.9206249006093,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the customer being frustrated with the recurring problem of report generation and their request to speak to a manager. It includes all relevant details without unnecessary fluff. The next action is also highly relevant, as escalating the issue to a manager and ensuring a thorough investigation directly addresses the customer's request and the ongoing problem they are experiencing."
+    },
+    {
+      "case_id": "SN-037",
+      "latency_ms": 1909.6713331528008,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer wanting to update their billing email and includes the reason for the change, which is the loss of access to the old email. There is no irrelevant information included. The next action is perfectly logical and directly addresses the customer's request by specifying the update to the billing email for the provided account number."
+    },
+    {
+      "case_id": "SN-038",
+      "latency_ms": 1482.7068750746548,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issues raised by the customer, including frustration with service quality, slow app performance, broken features, and ineffective support, all while noting the customer's payment concern. There is no irrelevant fluff included. The next action is also appropriate, as it acknowledges the customer's concerns and proposes escalating the issue to the technical team, which is a logical and actionable step to address the customer's dissatisfaction."
+    },
+    {
+      "case_id": "SN-039",
+      "latency_ms": 1664.124249946326,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's inquiry about white-labeling the product for their clients, without including any irrelevant details. The next action is also highly relevant, as it suggests providing information on white-labeling options and requirements, which directly addresses the customer's question."
+    },
+    {
+      "case_id": "SN-040",
+      "latency_ms": 1798.0996668338776,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the payment failure while also mentioning the customer's desire to sign up today, without including irrelevant details. The next action is logical and actionable, addressing both the investigation of the payment issue and assisting with the sign-up process, which aligns perfectly with the customer's intent."
+    },
+    {
+      "case_id": "SN-041",
+      "latency_ms": 1574.6514580678195,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer wanting to prevent their account from being deleted due to inactivity, without including irrelevant details. The next action is highly useful as it directly addresses the customer's intent by offering instructions on how to reactivate the account or confirm activity, which is exactly what the customer needs to do to prevent deletion."
+    },
+    {
+      "case_id": "SN-042",
+      "latency_ms": 1799.4637081865221,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's request to remove one user and add another, without including any irrelevant details. The next action is also perfectly aligned with the customer's intent, providing a clear and actionable step to process the changes to the team plan."
+    },
+    {
+      "case_id": "SN-043",
+      "latency_ms": 1614.6349587943405,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer receiving unwanted marketing emails despite multiple unsubscriptions and mentions the concern regarding GDPR compliance. It also includes the customer's request for confirmation, which is essential. The next action is logical and actionable, as it directly addresses the customer's request by confirming the unsubscription and ensuring compliance with GDPR, along with a response to the customer. Both the summary and next action are relevant and useful."
+    },
+    {
+      "case_id": "SN-044",
+      "latency_ms": 2033.411624841392,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's complaint regarding the unauthorized charge for additional seats on their invoice. It does not include any irrelevant information, making it highly relevant. The next action is also very useful as it suggests investigating the discrepancy and correcting it if necessary, which directly addresses the customer's concern and includes a follow-up, ensuring customer satisfaction."
+    },
+    {
+      "case_id": "SN-045",
+      "latency_ms": 1428.237000014633,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the account being suspended and the customer's concern about deadlines, without including irrelevant details. The next action is logical and actionable, directly addressing the customer's need for assistance in restoring access to their account."
+    },
+    {
+      "case_id": "SN-046",
+      "latency_ms": 1317.9883749689907,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the customer's main request for a phone number and their preference for phone support over chat, without any irrelevant details. The next action is perfectly aligned with the customer's request, as it directly addresses their need by offering the phone number for support."
+    },
+    {
+      "case_id": "SN-047",
+      "latency_ms": 2001.794874900952,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's concern regarding the app's updated button layout affecting their son's ability to use it, as well as the specific request for reverting to the old layout or obtaining an accessibility mode. There is no irrelevant information included. The next action is logical and actionable, as it directly addresses the customer's request by proposing to investigate options and respond with solutions, which is exactly what the customer is seeking."
+    },
+    {
+      "case_id": "SN-048",
+      "latency_ms": 1538.4910409338772,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the customer's inquiry about HIPAA compliance for their software in a medical practice without any irrelevant details. The next action is also highly useful, as it suggests providing specific information about HIPAA compliance features and resources, which directly addresses the customer's urgent request."
+    },
+    {
+      "case_id": "SN-049",
+      "latency_ms": 1492.9882078431547,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's inquiry about changing their plan and the billing process without including irrelevant details. The next action is logical and actionable, as it addresses both parts of the customer's question by providing information on changing the plan and clarifying the billing process."
+    },
+    {
+      "case_id": "SN-050",
+      "latency_ms": 1832.1194590535015,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer receiving an unexpected password reset email and their concern for account security without including irrelevant details. The next action is logical and actionable, advising the customer to ignore the email while also suggesting a proactive step of changing their password if they feel it's necessary, which directly addresses the customer's intent."
+    },
+    {
+      "case_id": "SN-051",
+      "latency_ms": 1646.414333023131,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer note, specifically the inquiry about CRM integrations and the context of comparing with other providers, without including any irrelevant information. The next action is also highly relevant and actionable, as providing a list of supported CRM integrations directly addresses the customer's request."
+    },
+    {
+      "case_id": "SN-052",
+      "latency_ms": 2437.7320408821106,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the customer wanting to complain about receiving an email with personal data of others, without including any irrelevant information. The next action is also very useful as it provides a clear and actionable step for the customer to take, ensuring that their complaint is addressed appropriately."
+    },
+    {
+      "case_id": "SN-053",
+      "latency_ms": 1655.61458398588,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer wanting a trial extension due to financial constraints, while also noting their interest in subscribing later. There is no irrelevant information included. The next action is logical and actionable, as it directly addresses the customer's request by checking the possibility of extending the trial and ensuring a response is provided."
+    },
+    {
+      "case_id": "SN-054",
+      "latency_ms": 2073.787458939478,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the customer struggling with small font size in the app, while also mentioning the customer's age and the attempts made to adjust the font size on their phone. There is no irrelevant information included. The next action is also appropriate as it addresses the customer's concern by suggesting reporting the issue to the development team, which could lead to a solution for the customer."
+    },
+    {
+      "case_id": "SN-055",
+      "latency_ms": 1807.1888328995556,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer wanting to switch to a new tier with better features after recently renewing their plan. It includes all relevant details and omits unnecessary information. The next action is also highly relevant, as checking the policy on tier switching and informing the customer about their options directly addresses the customer's request and provides a clear path forward."
+    },
+    {
+      "case_id": "SN-056",
+      "latency_ms": 2013.9703748282045,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the customer claiming to have already paid the outstanding invoice and having a confirmation email, without including irrelevant details. The next action is logical and actionable, as it directly addresses the customer's concern by verifying the payment status and providing clarification, which is exactly what the customer needs."
+    },
+    {
+      "case_id": "SN-057",
+      "latency_ms": 1475.5459579173476,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer note, highlighting both the positive experience with the interface and the specific inquiry about dark mode. There is no irrelevant information included. The next action is also perfectly aligned with the customer's request, as it involves checking for dark mode availability and informing the customer, which directly addresses their concern."
+    },
+    {
+      "case_id": "SN-058",
+      "latency_ms": 1966.8063330464065,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue regarding the CISO's concerns about data residency and its impact on the renewal process without including irrelevant details. The next action is also highly relevant, as it suggests providing the necessary information to address the CISO's concerns, which is essential for facilitating the renewal. Both scores reflect a perfect alignment with the customer's needs."
+    },
+    {
+      "case_id": "SN-059",
+      "latency_ms": 1830.9756668750197,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer being unable to make changes to the team account due to the previous admin leaving, and it concisely states the request for transferring admin access. There is no irrelevant information included. The next action is also highly relevant as it proposes to investigate the process for transferring admin access and offers to assist the customer, which directly addresses the customer's needs."
+    },
+    {
+      "case_id": "SN-060",
+      "latency_ms": 1946.9140830915421,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the customer wanting to downgrade from a team plan to an individual plan and mentions the request for a partial refund due to an overpayment. It does not include any irrelevant information. The next action is logical and actionable, as it directly addresses the customer's request to process the downgrade and check for refund eligibility, which is exactly what the customer is seeking."
+    },
+    {
+      "case_id": "SN-061",
+      "latency_ms": 1649.0270420908928,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's inquiry about API support for webhooks and specifies the context of triggering events based on user actions, without including irrelevant details. The next action is also highly useful as it directly addresses the customer's request by offering to provide information on API webhook support and implementation, which is exactly what the customer needs."
+    },
+    {
+      "case_id": "SN-062",
+      "latency_ms": 1500.0340410042554,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the account being locked due to failed login attempts and highlights the customer's concern about unauthorized access. It does not include any irrelevant information. The next action is also very useful as it directly addresses the customer's situation by suggesting to unlock the account and investigate the unauthorized access attempts, which aligns perfectly with the customer's intent."
+    },
+    {
+      "case_id": "SN-063",
+      "latency_ms": 1589.200209127739,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core request for a demo, the size of the team, and the focus on compliance without including any irrelevant details. The next action is also perfectly aligned with the customer's request, as it directly addresses scheduling the demo and discussing compliance, which is essential for the customer in the healthcare space."
+    },
+    {
+      "case_id": "SN-064",
+      "latency_ms": 2063.2609580643475,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer experiencing a problem with the checkout page on Safari, specifically mentioning the devices used and the symptoms of the issue. It does not include any irrelevant information. The next action is also highly relevant, as it suggests investigating the compatibility of the checkout page with the specific version of Safari mentioned by the customer, which is a logical and actionable step towards resolving the customer's issue."
+    },
+    {
+      "case_id": "SN-065",
+      "latency_ms": 1999.18520799838,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the employee misusing their account by sharing login information, and it includes the request for immediate action without alerting the employee. There is no irrelevant information included. The next action is also perfectly aligned with the customer's intent, as it directly addresses the request to disable access discreetly. Both the summary and the next action are clear and relevant."
+    },
+    {
+      "case_id": "SN-066",
+      "latency_ms": 2011.1180420499295,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer wanting to change their account name due to marriage, without including any irrelevant details. The next action is logical and actionable, as it directly addresses the customer's request to update the name and includes a confirmation step via email, which is appropriate."
+    },
+    {
+      "case_id": "SN-067",
+      "latency_ms": 1780.4458749014884,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer experiencing a '503 service unavailable' error specifically in the analytics section, while noting that other features of the app are functioning normally. It also mentions the timeframe of when the issue started and the fact that it persists across different browsers and devices, which are all relevant details. The next action is highly relevant and actionable, as it suggests investigating the server status for the analytics section, which directly addresses the customer's problem. Providing an update to the customer is also a logical step to keep them informed."
+    },
+    {
+      "case_id": "SN-068",
+      "latency_ms": 2658.554916968569,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's inquiry about bulk deletion of old records, specifically mentioning the number of entries and the concern about manual deletion. It does not include any irrelevant information. The next action is also highly relevant, as it suggests providing information on bulk deletion options or tools, which directly addresses the customer's request for assistance."
+    },
+    {
+      "case_id": "SN-069",
+      "latency_ms": 1441.8840839061886,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's request for a Data Processing Agreement and includes the relevant company name and location without any irrelevant details. The next action is also very useful as it directly addresses the customer's request by either sending the agreement or providing direction to the appropriate resource, which aligns perfectly with the customer's intent."
+    },
+    {
+      "case_id": "SN-070",
+      "latency_ms": 1553.942333906889,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer accidentally sending a sensitive message to the wrong workspace and their request for deletion or recall. It includes all relevant details without any fluff. The next action is also highly useful as it directly addresses the customer's request by checking the possibility of deleting or recalling the message and informing the customer of the outcome, which is exactly what the customer needs."
+    },
+    {
+      "case_id": "SN-071",
+      "latency_ms": 1174.2646251805127,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the customer's inquiry about the differences between the Starter and Growth plans without including any irrelevant information. The next action is also appropriate as it suggests providing a detailed comparison, which directly addresses the customer's question."
+    },
+    {
+      "case_id": "SN-072",
+      "latency_ms": 1630.5465421173722,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's inquiry regarding data privacy and security for a mental health support community, without including irrelevant details. The next action is highly useful as it directly addresses the customer's concerns by offering to provide detailed information about data collection, storage, and legal protections, which are exactly what the customer is asking for."
+    },
+    {
+      "case_id": "SN-073",
+      "latency_ms": 2309.5808748621494,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's concern regarding the drop in email open rates, including the specific percentages and the impact on revenue. It avoids irrelevant details, making it highly relevant. The next action is also very useful as it directly addresses the customer's request for help by suggesting an investigation into the causes of the drop and offering insights or solutions, which aligns perfectly with the customer's intent."
+    },
+    {
+      "case_id": "SN-074",
+      "latency_ms": 1865.086416946724,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's difficulty with the CAPTCHA system due to their disability and their request for an accessible alternative. There is no irrelevant information included. The next action is also highly relevant as it directly addresses the customer's request by offering information on accessible alternatives and assistance with account creation, which is exactly what the customer needs."
+    },
+    {
+      "case_id": "SN-075",
+      "latency_ms": 1745.2400408219546,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's inquiry about data access after account closure and the possibility of a grace period. It avoids irrelevant details and focuses on the main question. The next action is also highly relevant, as it suggests providing the necessary information regarding data access and the grace period, which directly addresses the customer's intent."
+    },
+    {
+      "case_id": "SN-076",
+      "latency_ms": 4187.695875065401,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's inquiry regarding volume pricing and the sales cycle duration, without including any irrelevant details. The next action is also highly relevant, as it directly addresses the customer's request for information on enterprise pricing and the sales cycle, making it actionable and useful."
+    },
+    {
+      "case_id": "SN-077",
+      "latency_ms": 1846.4907498564571,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer needing help with their project settings after following incorrect AI advice. It succinctly mentions the deletion of the config file and the need for restoration, without any irrelevant details. The next action is also highly relevant as it directly addresses the customer's request for assistance in restoring the config file and includes an investigation into the AI's suggestion, which is a logical step to prevent future issues. Both scores reflect a perfect alignment with the customer's needs."
+    },
+    {
+      "case_id": "SN-078",
+      "latency_ms": 1955.3701248951256,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer feeling ignored due to a lack of updates on their ticket, while also mentioning the ticket number and duration. It does not include any irrelevant information. The next action is logical and directly addresses the customer's concern by proposing to escalate the ticket, which is likely to lead to timely updates and resolution."
+    },
+    {
+      "case_id": "SN-079",
+      "latency_ms": 1739.6162499208003,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the parent's request for immediate deletion of their child's account data due to the age restriction and lack of consent. It is concise and relevant, without any unnecessary details. The next action is logical and actionable, directly addressing the customer's intent by processing the account deletion and confirming it via email, which aligns perfectly with the parent's request."
+    },
+    {
+      "case_id": "SN-080",
+      "latency_ms": 2439.2605419270694,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of app performance problems occurring every weekday morning for a specific duration, without including irrelevant details. The next action is logical and actionable, as it involves investigating the reported performance issues and communicating the findings to the customer, which directly addresses the customer's concerns."
+    },
+    {
+      "case_id": "SN-081",
+      "latency_ms": 2223.680790979415,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The summary accurately captures the core issue of the customer wanting to recover an unsent message, emphasizing its importance. There is no irrelevant information included. The next action is also highly relevant, as it suggests providing information on recovery options and offers to escalate the issue if needed, which directly addresses the customer's request."
+    },
+    {
+      "case_id": "SN-082",
+      "latency_ms": 2036.1160419415683,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's post being flagged and removed, as well as their belief that it did not violate guidelines and their request for restoration and an explanation. There is no irrelevant information included. The next action is logical and actionable, directly addressing the customer's request by suggesting to review the flagged post, provide an explanation, and restore it if appropriate. Both the summary and next action are relevant and useful."
+    },
+    {
+      "case_id": "SN-083",
+      "latency_ms": 2604.600250022486,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": true,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer receiving an unsolicited call on their personal mobile number and their request to be added to a do not contact list, without including irrelevant details. The next action is logical and directly addresses the customer's concerns by proposing to investigate the source of the phone number and to add the customer to the do not contact list, which aligns perfectly with the customer's request."
+    },
+    {
+      "case_id": "SN-084",
+      "latency_ms": 1641.7582500725985,
+      "schema_valid": true,
+      "sentiment_match": true,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer experiencing a 'quota exceeded' error while their usage is at 60%. It succinctly mentions the customer's suspicion about the quota tracking or the error message, without including irrelevant details. The next action is logical and actionable, as it directly addresses the customer's issue by suggesting an investigation into the quota tracking and verification of the API key usage. Both the summary and the next action are clear and relevant."
+    },
+    {
+      "case_id": "SN-085",
+      "latency_ms": 1740.7922081183642,
+      "schema_valid": true,
+      "sentiment_match": false,
+      "urgency_match": false,
+      "relevance_score": 5,
+      "usefulness_score": 5,
+      "judge_reasoning": "The candidate summary accurately captures the core issue of the customer's concern about the price increase while also noting their long-term loyalty, which is relevant context. There is no irrelevant fluff included. The next action is logical and actionable, as it suggests acknowledging the feedback and considering a loyalty discount or alternative solutions, directly addressing the customer's concern."
+    }
+  ]
+}

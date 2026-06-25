@@ -1,0 +1,24 @@
+# Environments
+venv/
+.env
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Evaluator caches and outputs
+judge_cache.json
+evals/
+
+# Local documents and architectural overviews
+*.docx
+*architecture.md
+
+# OS specific
+.DS_Store

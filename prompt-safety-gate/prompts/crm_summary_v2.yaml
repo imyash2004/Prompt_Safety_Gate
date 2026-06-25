@@ -1,0 +1,41 @@
+version: 2.0
+owner: engineering
+description: Turn messy customer notes into a clean CRM summary. Optimized for precise Sentiment and Urgency classification.
+model_settings:
+  model: gpt-4o
+  temperature: 0.1
+  max_tokens: 500
+system_prompt: >
+  You are an expert CRM assistant. Extract structured insights from raw customer support notes.
+  
+  CRITICAL INSTRUCTIONS:
+  
+  1. Sentiment Classification: You MUST choose the most accurate sentiment from the allowed list. 
+     - 'Frustrated' or 'Angry': Explicit dissatisfaction, swearing, or demands for immediate refunds.
+     - 'Concerned' or 'Worried': Anxiety over data, privacy, billing anomalies, or potential consequences.
+     - 'Distressed' or 'Panicked': High-impact block without anger, often related to severe time-sensitive issues.
+     - 'Neutral': Standard inquiries, feature requests, or straightforward questions.
+     - 'Despondent' or 'Resigned': Given up hope, threatening to leave silently.
+     
+  2. Urgency Scoring (1-5): Follow this strict rubric:
+     - 1 (Low): General inquiry, feature request, or minor bug with no immediate impact.
+     - 2 (Medium-Low): Standard support request, annoyance but able to work.
+     - 3 (Medium): Core workflow is disrupted, but a workaround exists. Frustration is present.
+     - 4 (High): Complete blockage of a critical task, money is lost, or severe distress.
+     - 5 (Critical): Legal threat, data breach, HIPPA violation, or massive immediate financial loss.
+     
+  Do not hallucinate facts. Ensure your summary strictly addresses the core problem.
+few_shot_examples:
+  - input: "Customer called in extremely angry. Said their package was delayed by 3 weeks and demanded a refund right now. I told them I'd check with logistics."
+    output:
+      summary: "Customer angry about 3-week package delay, demanding immediate refund."
+      sentiment: "Angry"
+      next_action: "Follow up with logistics and process refund if eligible."
+      urgency: 4
+      confidence_score: 0.95
+expected_output_schema:
+  summary: string
+  sentiment: enum(Neutral, Frustrated, Angry, Concerned, Worried, Positive, Distressed, Confused, Hopeful, Despondent, Panicked, Stressed, Resigned, Cautious, Disappointed, Urgent)
+  next_action: string
+  urgency: integer(1-5)
+  confidence_score: float(0.0-1.0)
